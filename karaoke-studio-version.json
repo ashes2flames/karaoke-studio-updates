@@ -1,0 +1,12 @@
+{
+  "version": "0.12",
+  "versionCode": 14,
+  "notes": [
+    "Check for updates in Settings › About (and once in a while when the app opens)",
+    "Share the app: copy or share the download link",
+    "Your settings, songs and recordings stay when you update"
+  ],
+  "download": "https://1drv.ms/u/c/3035b51254bbdb60/IQBWkQcM5TI3S6PEvboAgcVUASmkNUjLZYtXVogOqIPQqiw",
+  "sha256": "9a9d0760988a58bbb3b8ba0fdcedf8d3edf3b7146ef0e5301784105034067aca",
+  "size": 61930781
+}
