@@ -1,12 +1,12 @@
 {
-  "version": "0.12",
-  "versionCode": 14,
+  "version": "0.13",
+  "versionCode": 15,
   "notes": [
-    "Check for updates in Settings › About (and once in a while when the app opens)",
-    "Share the app: copy or share the download link",
+    "Update checks now read a small version note on GitHub",
+    "Update now and Share open the OneDrive download page: tap Download, then Install",
     "Your settings, songs and recordings stay when you update"
   ],
   "download": "https://1drv.ms/u/c/3035b51254bbdb60/IQBWkQcM5TI3S6PEvboAgcVUASmkNUjLZYtXVogOqIPQqiw",
-  "sha256": "9a9d0760988a58bbb3b8ba0fdcedf8d3edf3b7146ef0e5301784105034067aca",
+  "sha256": "dd10f2492981438beae16eb2a812d0c723698c66f9b6012962f47128ffdded27",
   "size": 61930781
 }
